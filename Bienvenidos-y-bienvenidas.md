@@ -1,1 +1,0 @@
-## ¡Que bueno vernos por acá! Te cuento de qué se trata misNotas app ## 
